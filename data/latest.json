@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:07:39.517153+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:40:56.827844+00:00",
   "agents": {
     "world_politics": {
       "name": "World Politics Agent",
@@ -8,7 +8,7 @@
     },
     "breaking_news": {
       "name": "Breaking News Agent",
-      "content": "[error] Breaking News Agent ব্যর্থ হয়েছে: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+      "content": "[error] Breaking News Agent ব্যর্থ হয়েছে: বারবার সাময়িক সমস্যার (429/503) কারণে রিকোয়েস্ট ব্যর্থ হয়েছে।"
     },
     "economy": {
       "name": "Economy Agent",
