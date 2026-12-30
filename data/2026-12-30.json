@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T06:31:11.218535+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:47:08.225812+00:00",
   "agents": {
     "world_politics": {
       "name": "World Politics Agent",
@@ -8,7 +8,7 @@
     },
     "breaking_news": {
       "name": "Breaking News Agent",
-      "content": "[error] Breaking News Agent ব্যর্থ হয়েছে: বারবার সাময়িক সমস্যার (429/503) কারণে রিকোয়েস্ট ব্যর্থ হয়েছে।"
+      "content": "[error] Breaking News Agent ব্যর্থ হয়েছে: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
     },
     "economy": {
       "name": "Economy Agent",
@@ -20,7 +20,7 @@
     },
     "conflict_analysis": {
       "name": "Conflict & Security Analysis Agent",
-      "content": "[error] Conflict & Security Analysis Agent ব্যর্থ হয়েছে: বারবার সাময়িক সমস্যার (429/503) কারণে রিকোয়েস্ট ব্যর্থ হয়েছে।"
+      "content": "[error] Conflict & Security Analysis Agent ব্যর্থ হয়েছে: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
     },
     "technology": {
       "name": "Technology & AI Agent",
